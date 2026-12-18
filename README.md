@@ -1,46 +1,19 @@
+## Hewo!
 
-```
-                   +#*********#*                   
-               -#******************-               
-             *************************             
-           ****=+##*************##+=****           dominic@github
-          ****      +-       -+      #***.         ------------------------------
-         ****#                       #****:        Username: DominicTWHV
-        *#**##                       ##**##        
-       -****#                         #****=       
-       #****=                         :****#       
-       *****.                          *****       
-       *****:                          *****       
-       *****+                         -*****       Languages: SQL, Python, HTML, CSS, JS, Markdown, Bash
-       *****#                         #*****       Live Laugh Git
-        #****#:                      #****#        -----------------------------
-        =**   =*=                 :#******+        
-         +*+    ****#         =**********+         
-          +**                  *********+          
-            **                 ********            
-              +*#**#           *****+              
-                 +**           **+
-```
- 
----
+I'm Dominic. I'm working on the future of smart content moderation @ [cockatoo.dev](https://huggingface.co/cockatoo-dev).
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=DominicTWHV&theme=transparent&hide_border=true&date_format=j%2Fn%5B%2FY%5D&sideLabels=D9DDC3" /></a>
-</p>
+### Currently
 
----
+- Building models and tools for smarter content moderation
+- Losing a scream battle with a bird 🦜
 
-## Get in Touch  
-**Email:** dominic@twhvyt.com
+> [!NOTE]
+> This GitHub account is primarily public mirror. Most active development happens on my private Gitea instance
 
-**Website:** [twhvyt.com](https://twhvyt.com)  
+### Get in Touch
 
-**Cockatoo:** [cockatoo.dev](https://cockatoo.dev/)
+[![Email](https://img.shields.io/badge/Email-dominic%40twhvyt.com-333333?style=flat-square)](mailto:dominic@cockatoo.dev)
+[![Website](https://img.shields.io/badge/Website-twhvyt.com-333333?style=flat-square)](https://twhvyt.com)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-DominicTWHV-333333?style=flat-square&logo=huggingface)](https://huggingface.co/DominicTWHV)
 
-**HuggingFace:** [DominicTWHV](https://huggingface.co/DominicTWHV)
-
-*Unsolicited marketing/advertising/spam emails will be treated with an address block. Automated outreach not welcomed.*
-
----
-
-I use a private Gitea instance for most of my work now. GitHub is just a public mirror.
+_Unsolicited marketing, advertising, or spam emails will result in an address block. Automated outreach is not welcome_
